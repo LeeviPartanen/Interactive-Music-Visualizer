@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  background: #111;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  border: 2px solid #eee;
+  background: #111;
+  width: 800px;
+  height: 400px;
+}
+
+input[type="file"] {
+  margin-bottom: 10px;
+}
