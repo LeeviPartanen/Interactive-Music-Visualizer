@@ -1,4 +1,4 @@
-# Interactive Music Visualizer 🎵
+# Interactive Music Visualizer
 
 A browser-based music visualizer using **Web Audio API** and **Canvas**. Visualizes your audio file in real-time with colorful bars.
 
